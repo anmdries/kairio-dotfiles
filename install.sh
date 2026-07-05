@@ -57,7 +57,6 @@ echo "[3/4] Instalando AUR..."
 
 paru -S --needed \
     swww \
-    mvpaper \
     noctalia-git
 
 # -----------------------------
