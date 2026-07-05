@@ -1,0 +1,54 @@
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    terminal: "kitty";
+    drun-display-format: "{name}";
+    disable-history: false;
+}
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+
+    background:     #0B1020;
+    background-alt: #11162A;
+
+    foreground:     #E8EAF2;
+    selected:       #B388FF;
+
+    blue:   #5DA9FF;
+    cyan:   #5EE6FF;
+    red:    #FF5F87;
+}
+
+/* Ventana principal */
+window {
+    width: 40%;
+    background-color: @background;
+    border: 2px solid @blue;
+    border-radius: 12px;
+}
+
+/* Caja de entrada */
+entry {
+    background-color: @background-alt;
+    padding: 10px;
+    border-radius: 8px;
+    text-color: @foreground;
+}
+
+/* Lista */
+listview {
+    spacing: 5px;
+}
+
+/* Items */
+element {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* Hover */
+element selected {
+    background-color: @selected;
+    text-color: #0B1020;
+}
