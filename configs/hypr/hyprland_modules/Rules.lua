@@ -1,6 +1,31 @@
 --------------------------------
 -- WINDOWS AND WORKSPACES
 --------------------------------
+hl.config({
+  windowrulev2 = {
+    -- Kitty: strong glass effect
+    "opacity 0.40 0.40,class:^(kitty)$",
+
+    -- Dolphin: strong glass effect
+"opacity 0.40 0.40,class:^(org.kde.dolphin)$",
+"opaque false,class:^(org.kde.dolphin)$",
+"no_blur false,class:^(org.kde.dolphin)$",
+    -- Rofi: glass-style launcher
+    "opacity 0.85 0.85,class:^(Rofi)$",
+
+    -- Extra terminals (if you use another one)
+    "opacity 0.45 0.45,class:^(Alacritty)$",
+    "opacity 0.45 0.45,class:^(foot)$",
+
+    -- Keep browsers fully opaque
+    "opacity 1.00 1.00,class:^(firefox)$",
+    "opacity 1.00 1.00,class:^(brave-browser)$",
+
+    -- Keep editors and work apps fully opaque
+    "opacity 1.00 1.00,class:^(code)$",
+    "opacity 1.00 1.00,class:^(Code)$",
+  },
+})
 
 -----------------------------
 -- SYSTEM RULES

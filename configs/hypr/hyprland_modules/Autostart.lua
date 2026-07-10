@@ -1,7 +1,7 @@
 -- -- -- -- -- --   AUTOSTART -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
 -- -- -- -- -- -- -- -- -- -- --  -- -- -- -- -- -- -- -- -- -- -- -- -- --
 
-hl.on("hyprland:start", function()
+hl.on("hyprland.start", function()
     -- terminal
     hl.exec_cmd("kitty")
 

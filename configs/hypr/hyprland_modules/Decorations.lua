@@ -12,13 +12,13 @@ hl.config({
 
     blur = {
       enabled = true,
-      size = 10,
+      size = 14,
       passes = 4,
-      vibrancy = 0.25,
+      vibrancy = 0.35,
     },
 
     active_opacity = 0.95,
-    inactive_opacity = 0.88,
+    inactive_opacity = 0.90,
     fullscreen_opacity = 1.0,
   },
 })

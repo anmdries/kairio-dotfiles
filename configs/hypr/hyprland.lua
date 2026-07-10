@@ -9,5 +9,4 @@ require("hyprland_modules/Rules")
 require("hyprland_modules/Animations")
 require("hyprland_modules/Layouts")
 require("hyprland_modules/Decorations")
-
 require("hyprland_modules/Noctalia")

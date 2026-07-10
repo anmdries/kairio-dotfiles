@@ -45,6 +45,7 @@ hl.workspace_rule({ workspace = "5", monitor = "DP-1", persistent = true })
 -----------------
 ----Keybinds------
 --------------------
+local mainMod = "SUPER"
 local ipc = "noctalia msg"
 
 -- Core binds
